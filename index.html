@@ -13,7 +13,7 @@
 /* ===== Shaadi Seasons — light theme =====
    Palette: pearl paper, soft stone, ink, antique champagne gold.
    Glass (blur) is used only on the nav bar and cards; sections are solid. */
-:root{--paper:#f8f7f4;--sand:#eeece6;--ink:#1a1816;--ink2:#3c3934;--mute:#6c6860;--gold:#c9a24b;--gold-hi:#e2c375;--gold-m:#9a7324;--maroon:#731c2e;--gold-d:#7f5f22;--line:rgba(26,24,22,.12);--line-g:rgba(201,162,75,.5);--ease:cubic-bezier(.22,1,.36,1);--logo-fx:brightness(0);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--paper:#fff3cf;--sand:#f4e2ad;--ink:#1a1816;--ink2:#3c3934;--mute:#6c6860;--gold:#c9a24b;--gold-hi:#e2c375;--gold-m:#9a7324;--maroon:#731c2e;--gold-d:#7f5f22;--line:rgba(26,24,22,.12);--line-g:rgba(201,162,75,.5);--ease:cubic-bezier(.22,1,.36,1);--logo-fx:brightness(0);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-padding-top:env(safe-area-inset-top,0px);background:var(--paper)}
 *,*::before,*::after{box-sizing:border-box}
 body{margin:0;font:400 16px/1.75 Montserrat,system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden;-webkit-font-smoothing:antialiased}
@@ -53,7 +53,7 @@ body[data-page="home"] .nav{background:rgba(248,247,244,.62);border-color:rgba(2
 .burger i:first-child{top:16px}.burger i:last-child{top:25px}
 .nav.open .burger i:first-child{top:20px;transform:rotate(45deg)}.nav.open .burger i:last-child{top:20px;transform:rotate(-45deg)}
 /* home hero backdrop: the photo, washed to a high-key pearl so dark type stays crisp */
-.fx{--wash:linear-gradient(180deg,rgba(248, 247, 244, 0.088) 0%,rgba(248, 247, 244, 0.137) 45%,rgba(248,247,244,.95) 100%);position:fixed;inset:0;z-index:0;display:none;background:var(--wash),url('images/image%201.jpg') center/cover no-repeat,radial-gradient(55% 50% at 72% 28%,rgba(201,162,75,.3),transparent 62%),radial-gradient(45% 45% at 15% 85%,rgba(201,162,75,.18),transparent 60%),linear-gradient(160deg,#f3efe6,#e6dfd0);background-size:cover;background-position:center}
+.fx{--wash:linear-gradient(180deg,rgba(248, 247, 244, 0.088) 0%,rgba(248, 247, 244, 0.137) 45%,rgba(248,247,244,.95) 100%);position:fixed;inset:0;z-index:0;display:none;background:var(--wash),url('https://images.pexels.com/photos/37331192/pexels-photo-37331192.jpeg') center/cover no-repeat,radial-gradient(55% 50% at 72% 28%,rgba(201,162,75,.3),transparent 62%),radial-gradient(45% 45% at 15% 85%,rgba(201,162,75,.18),transparent 60%),linear-gradient(160deg,#f3efe6,#e6dfd0);background-size:cover;background-position:center,42% 25%,center,center,center}
 .fx::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 62%,var(--paper))}
 body[data-page="home"] .fx{display:block}
 main,footer{position:relative;z-index:1}
@@ -163,7 +163,7 @@ body[data-page="gallery"] #gbg{display:block}
 </head>
 <body data-page="home">
 <header class="nav">
-  <a class="logo" href="#home" data-nav="home"><img src="images/cam Logo.png" alt="Shaadi Seasons" width="100%" height="auto"></a>
+  <a class="logo" href="#home" data-nav="home"><img src="cam%20Logo.png" alt="Shaadi Seasons" width="100%" height="auto"></a>
   <button class="burger" aria-label="Open menu"><i></i><i></i></button>
   <nav class="links">
     <a href="#home" data-nav="home">Home</a><a href="#about" data-nav="about">About us</a><a href="#gallery" data-nav="gallery">Gallery</a><a href="#services" data-nav="services">Services &amp; pricing</a><a href="#contact" data-nav="contact">Contact</a>
@@ -178,9 +178,9 @@ body[data-page="gallery"] #gbg{display:block}
 <!-- HOME -->
 <section class="page on" id="p-home">
   <div class="hero"><div>
-    <span class="lab rv">Wedding photography studio</span>
+    <span class="lab rv"style="color:var(--paper)">Wedding photography studio</span>
     <h1 class="gt rv" style="--d:.15s">Shaadi Seasons</h1>
-    <p class="rv" style="--d:.35s color:var(--paper)">You dream of momentous wedding? We make it a true.<br> All through your euphric journey, we walk with you.</p>
+    <p class="rv" style="--d:.35s; color:rgb(253, 246, 210)"><b>You dream of momentous wedding? We make it a true.<br> All through your euphric journey, we walk with you.</b></p>
     <div class="row rv" style="--d:.55s"><a class="btn" href="#gallery" data-nav="gallery">View gallery</a><a class="btn o" href="#contact" data-nav="contact">Book your date</a></div>
     <div class="cue"></div>
   </div></div>
@@ -288,31 +288,37 @@ body[data-page="gallery"] #gbg{display:block}
 </main>
 
 <footer class="foot">
-  <a class="logo" href="#home" data-nav="home"><img src="images/cam Logo.png" alt="Shaadi Seasons" width="100%" height="auto"></a>
+  <a class="logo" href="#home" data-nav="home"><img src="cam%20Logo.png" alt="Shaadi Seasons" width="100%" height="auto"></a>
   <nav><a href="#home" data-nav="home">Home</a><a href="#about" data-nav="about">About us</a><a href="#gallery" data-nav="gallery">Gallery</a><a href="#services" data-nav="services">Services &amp; pricing</a><a href="#contact" data-nav="contact">Contact</a></nav>
   <small>© 2026 Shaadi Seasons. Photography by Manish Susodhiya.</small>
 </footer>
 <div id="lb"><canvas id="lbb" aria-hidden="true"></canvas><img id="lbi" alt="Enlarged photograph"></div>
 
 <script>
-const WA='+919974417359'; // replace with the studio WhatsApp number: country code + number, no "+"
+const WA='+919863242498'; // replace with the studio WhatsApp number: country code + number, no "+"
 const SRC=[
-  'images/gallery 7.jpg',
-  'images/gallery 2.jpg',
-  'images/gallery 3.jpg',
-  'images/gallery 4.jpg',
-  'images/gallery 5.jpg',
-  'images/gallery 6.jpg',
-  'images/gallery 10.jpg',
-  'images/gallery 8.jpg',
-  'images/Gallery 1.jpg',
-  'images/gallery 9.jpg',
-  'images/image 2.jpg',
-  'images/image 1.jpg',
+  'https://images.pexels.com/photos/34479857/pexels-photo-34479857.jpeg',
+  'https://images.pexels.com/photos/30840215/pexels-photo-30840215.jpeg',
+  'https://images.pexels.com/photos/20752381/pexels-photo-20752381.jpeg',
+  'https://images.pexels.com/photos/17154866/pexels-photo-17154866.jpeg',
+  'https://images.pexels.com/photos/34588510/pexels-photo-34588510.jpeg',
+  'https://images.pexels.com/photos/32947806/pexels-photo-32947806.jpeg',
+  'https://images.pexels.com/photos/17000484/pexels-photo-17000484.jpeg',
+  'https://images.pexels.com/photos/19551686/pexels-photo-19551686.jpeg',
+  'https://images.pexels.com/photos/12450621/pexels-photo-12450621.jpeg',
+  'https://images.pexels.com/photos/39137514/pexels-photo-39137514.jpeg',
+  'https://images.pexels.com/photos/38259818/pexels-photo-38259818.jpeg',
+  'https://images.pexels.com/photos/32213429/pexels-photo-32213429.jpeg',
+  'https://images.pexels.com/photos/12718210/pexels-photo-12718210.jpeg',
+  'https://images.pexels.com/photos/33088099/pexels-photo-33088099.jpeg',
+  'https://images.pexels.com/photos/27876564/pexels-photo-27876564.jpeg',
+  'https://images.pexels.com/photos/9931790/pexels-photo-9931790.jpeg',
+  'https://images.pexels.com/photos/18361995/pexels-photo-18361995.jpeg',
+  'https://images.pexels.com/photos/11091448/pexels-photo-11091448.jpeg'
 ];
 const G=[['Pre-wedding','pre','4/5'],['Ceremony','wed','1/1'],['Candid moments','can','3/4'],['Reception','rec','4/3'],['The vows','wed','3/4'],['Golden hour','pre','4/5'],['Bridal portrait','wed','1/1'],['Laughter','can','3/4'],['First dance','rec','4/3'],['Mehendi','can','4/5'],['Couple story','pre','3/4'],['The details','wed','1/1']];
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
-const WAI='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.2 14c-.2.6-1.2 1.1-1.7 1.2-.4 0-1 .2-3.2-.7-2.7-1.1-4.4-3.9-4.6-4.1-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg>';
+const WAI='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.2 14c-.2.6-1.2 1.1-1.7 1.2-.4 0-1 .2-3.2-.7-2.7-1.1-4.4-3.9-4.6-4.1-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.1.１-.3.3-.１.6.２.３.８ １．３ １．７ ２．１ １．２ １ ２．１ １．３ ２．４ １．５．３．１．５．１．６－．１ｌ．９－１．１ｃ．２－．３．４－．２．６－．１ｌ１．９＋０．９ｃ．３＋０．１．５＋０．２．５＋０．３．１＋０．２．１＋０．８－０．１＋１．４z"/></svg>';
 /* placeholder frames (swap for real photos via SRC) */
 const ph=(i,t)=>{const h=[38,42,34,46,30,40][i%6];return 'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(${h},40%,${80+i%4*3}%)"/><stop offset="1" stop-color="#ece6d8"/></linearGradient></defs><rect width="400" height="500" fill="url(#g)"/><circle cx="${120+i*37%200}" cy="${140+i*53%160}" r="90" fill="hsl(${h},55%,60%)" opacity=".22"/><text x="200" y="468" fill="#7f5f22" font-family="Georgia,serif" font-style="italic" font-size="22" text-anchor="middle" opacity=".85">${t}</text></svg>`)};
 const fig=(i,t,r,c)=>`<figure class="fig" data-c="${c||''}" style="aspect-ratio:${r}"><img class="lz" data-src="${SRC[i]||ph(i,t)}" alt="${t}, wedding photograph by Shaadi Seasons" loading="lazy" decoding="async"><figcaption>${t}</figcaption></figure>`;
